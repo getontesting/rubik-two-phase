@@ -13,7 +13,7 @@ const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 /** Search nodes spent on each cube: fixed, so the answer never depends on the clock. */
-const NODES_PER_CUBE = Number(process.env.SOLVE_NODES ?? 16000000);
+const NODES_PER_CUBE = Number(process.env.SOLVE_NODES ?? 32000000);
 /** The longest solution the first pass accepts before it starts shortening what it has. */
 const FIRST_PASS_MAX = 21;
 /** The fallback, only reached when the first pass spends its budget without any solution at all. */
